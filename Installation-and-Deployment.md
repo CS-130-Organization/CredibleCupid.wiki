@@ -20,6 +20,10 @@ git clone https://github.com/CS-130-Organization/CredibleCupid.git
 2. Open a terminal window and navigate to ``` CredibleCupid ``` directory
 3. Copy the environment configuration: The project uses environment variables stores in a ```.env``` file. After cloning the repository, copy the same  environment file ```env.Sample``` to ```.env``` in the root of the project
 ```cp env.Sample .env```
+ Open the .env file and configure the following variables:
+   ```
+   OPENAI_API_KEY=<insert your OpenAI API key>
+   ```
 You can modify the ```.env``` file as needed to configure any environemnet-specific settings, such as API keys or database configurations.
 
 4. Start the Docker container by running ```make```
