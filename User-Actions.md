@@ -38,5 +38,5 @@ Non-male users can send referrals by navigating to their profile page. Under the
 # Match Page
 On the Matches page of CredibleCupid (bottom right icon), users can view and all their mutual connections in a convenient grid layout. Each match is displayed with their profile photo and name, making it easy to keep track of your potential romantic connections. When you click on a match's profile card, a detailed view appears showing their complete profile information, including their credibility score, referrals, and email for taking the conversation off the platform. If you want to know more about this match, you can click "View Full Profile" to go to the user's profile page and see all their available information. The Matches page serves as your hub for managing potential relationships and reviewing the verified profiles you've matched with. 
 
-<img width="393" alt="image" src="https://github.com/user-attachments/assets/4d04628e-a348-49b1-a2a6-5484311d844f" width="292.5" height="633">
-<img width="393" alt="image" src="https://github.com/user-attachments/assets/82cc9ce7-cdfb-4202-a3da-c89b04812f9b" width="292.5" height="633">
+<img alt="image" src="https://github.com/user-attachments/assets/4d04628e-a348-49b1-a2a6-5484311d844f" width="292.5" height="633">
+<img alt="image" src="https://github.com/user-attachments/assets/82cc9ce7-cdfb-4202-a3da-c89b04812f9b" width="292.5" height="633">
