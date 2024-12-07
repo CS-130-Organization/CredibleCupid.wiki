@@ -22,7 +22,7 @@ git clone https://github.com/CS-130-Organization/CredibleCupid.git
 ```cp env.Sample .env```
  Open the .env file and configure the following variables:
    ```
-   OPENAI_API_KEY=<insert your OpenAI API key>
+   OPENAI_KEY=<insert your OpenAI API key>
    ```
 You can modify the ```.env``` file as needed to configure any environemnet-specific settings, such as API keys or database configurations.
 
