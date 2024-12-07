@@ -12,3 +12,26 @@ When browsing profiles on CredibleCupid, users can swipe through potential match
 
 * Passing on a user
 <img alt="image" src="https://github.com/user-attachments/assets/7c85720e-416d-4496-b94e-439887554790" width="292.5" height="633">
+
+# Update Profile
+When users want to update their profile on CredibleCupid, they'll find an easy-to-use profile editing interface by clicking their profile page (search icon on bottom left). Here, users can make changes to their personal information, including updating their profile photo by selecting a new image from their device. Users can modify their bio, occupation, and other personal details using simple text fields and dropdown menus. Once you've made your desired changes, simply click the "Save Changes" button to update your profile. The platform automatically runs these updates through our AI verification system whenever a user updates their profile. All profile updates are reflected immediately across the platform, ensuring your potential matches always see your most current information.
+* Profile Page
+<img alt="image" src="https://github.com/user-attachments/assets/378d4acd-ca8b-4c11-93da-386cfa154dca" width="292.5" height="633">
+
+* Edit Profile Page View
+<img alt="image" src="https://github.com/user-attachments/assets/47f8d48f-3a5a-44b5-b0da-aba9e62e5073" width="292.5" height="633">
+
+* Successfully Updating Bio Confirmation
+<img alt="image" src="https://github.com/user-attachments/assets/d7734ea1-cd28-4cf4-8e54-d074e92d4392" width="292.5" height="633">
+
+
+
+# Viewing and Sending Profiles
+## Male Users
+The referrals of male users is visible at the bottom of their profile pages. Clicking on the referral will take them to the profile of the user who sent in the referral.
+<img alt="image" src="https://github.com/user-attachments/assets/d07aeb88-1746-4a2b-a6ff-544373809b75" width="292.5" height="633">
+
+## Non-male Users
+Non-male users can send referrals by navigating to their profile page. Under the "Edit Profile" button, there is a "Refer a guy" button that appears if the user is not a male. Clicking on the "Refer a guy" button creates a pop-up form that allows the user to type in a referral in the text box and hit "Send".
+<img alt="image" src="https://github.com/user-attachments/assets/093fff0b-42c9-455f-b6d5-6a638efb5305" width="292.5" height="633">
+
