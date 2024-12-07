@@ -3,6 +3,9 @@
 2. Install docker, preferably via Docker Desktop to mitigate possible versioning issues. Follow this guide from Docker to either install Docker Desktop or their CLI tool: https://www.docker.com/get-started/
   a. If you plan on using Docker Desktop for WSL2, follow this guide to ensure proper functionality: https://docs.docker.com/desktop/features/wsl/
 
+\[Optional\] Setup a Python environment to test the profile validator
+
+
 
 # Setup
 
