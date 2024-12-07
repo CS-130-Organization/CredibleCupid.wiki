@@ -38,7 +38,7 @@ You can modify the ```.env``` file as needed to configure any environemnet-speci
 
 This makefile will build the Docker container, install any node dependencies, and host the site locally. This script also launches a primitive `watch` protocol that will recompile the site when changes are made while deployed.
 
-The application should now be running locally at http://localhost:3000. The database is accessible at http://localhost:3306. The API endpoints are accessible at http://localhost:
+The application should now be running locally at http://localhost:3000. The database is accessible at http://localhost:3306. The API endpoints are accessible at http://localhost:8000/api.
 
 <img alt="image" src="https://github.com/user-attachments/assets/317ff45d-a099-40e1-919e-3280f52ee4bd" width="292.5" height="633">
 
