@@ -16,20 +16,20 @@ cd your/preferred/location
 git clone https://github.com/CS-130-Organization/CredibleCupid.git
 ```
 # Deployment
-1. Open the cloned respository
+1. Open the cloned repository
 2. Open a terminal window and navigate to ``` CredibleCupid ``` directory
-3. Set up environment variables:
- * Create a new file called .env in the root directory
- * Add the following configuration:
-```
-OPENAI_KEY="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"
-```
+3. Copy the environment configuration: The project uses environment variables stores in a ```.env``` file. After cloning the repository, copy the same  environment file ```env.Sample``` to ```.env``` in the root of the project
+```cp env.Sample .env```
+You can modify the ```.env``` file as needed to configure any environemnet-specific settings, such as API keys or database configurations.
+
 4. Start the Docker container by running ```make```
 
 The application should now be running locally at ```http://localhost:3000```. 
-<img width="388" alt="image" src="https://github.com/user-attachments/assets/317ff45d-a099-40e1-919e-3280f52ee4bd">
+
+<img alt="image" src="https://github.com/user-attachments/assets/317ff45d-a099-40e1-919e-3280f52ee4bd" width="292.5" height="633">
 
 Note: Right click and select "Inspect" and select "Toggle device toolbar" to select an iPhone dimension (This is a mobile design running as a web-app).
+
 <img width="591" alt="image" src="https://github.com/user-attachments/assets/b46ee116-8264-4d6f-83f3-9de517c839b8">
 
 
