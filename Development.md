@@ -1,4 +1,11 @@
-# Installation
+# Dependencies
+1. Install node, preferably using a version manager like `nvm`. Follow the guide from Node.js: https://nodejs.org/en/learn/getting-started/how-to-install-nodejs
+2. Install docker, preferably via Docker Desktop to mitigate possible versioning issues. Follow this guide from Docker to either install Docker Desktop or their CLI tool: https://www.docker.com/get-started/
+  a. If you plan on using Docker Desktop for WSL2, follow this guide to ensure proper functionality: https://docs.docker.com/desktop/features/wsl/
+
+
+# Setup
+
 <img width="412" alt="image" src="https://github.com/user-attachments/assets/2edaff4c-8108-4108-a35d-a4a9acd2e128">
 
 1. Clone the repository using HTTPS:
@@ -15,6 +22,7 @@ cd your/preferred/location
 ```
 git clone https://github.com/CS-130-Organization/CredibleCupid.git
 ```
+
 # Deployment
 1. Open the cloned repository
 2. Open a terminal window and navigate to ``` CredibleCupid ``` directory
@@ -28,12 +36,15 @@ You can modify the ```.env``` file as needed to configure any environemnet-speci
 
 4. Start the Docker container by running ```make```
 
-The application should now be running locally at ```http://localhost:3000```. 
+This makefile will build the Docker container, install any node dependencies, and host the site locally. This script also launches a primitive `watch` protocol that will recompile the site when changes are made while deployed.
+
+The application should now be running locally at http://localhost:3000. The database is accessible at http://localhost:3306. The API endpoints are accessible at http://localhost:
 
 <img alt="image" src="https://github.com/user-attachments/assets/317ff45d-a099-40e1-919e-3280f52ee4bd" width="292.5" height="633">
 
 Note: Right click and select "Inspect" and select "Toggle device toolbar" to select an iPhone dimension (This is a mobile design running as a web-app).
 
 <img width="591" alt="image" src="https://github.com/user-attachments/assets/b46ee116-8264-4d6f-83f3-9de517c839b8">
+
 
 
