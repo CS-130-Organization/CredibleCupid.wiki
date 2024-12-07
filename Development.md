@@ -4,6 +4,23 @@
   a. If you plan on using Docker Desktop for WSL2, follow this guide to ensure proper functionality: https://docs.docker.com/desktop/features/wsl/
 
 \[Optional\] Setup a Python environment to test the profile validator
+1. Install miniconda: https://docs.anaconda.com/miniconda/
+   1. Posibly requires adding `conda` command to path
+
+2. Create new conda env w/ python 3.10 called `cs130`
+```
+conda create -n cs130 python=3.10
+```
+
+3. Activate conda env (different on windows)
+```
+conda activate cs130
+```
+
+4. Install requirements
+```
+pip install python-dotenv openai
+```
 
 
 
